@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "HW6_2", "HW6_2\HW6_2.pyproj", "{95730AD9-8C5C-4BF6-ADDF-60418E48C4A8}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "HW6_2_1", "HW6_2_1\HW6_2_1.pyproj", "{B6D2B5C0-5FE1-4B5F-B935-D7F0A161B776}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "HW6_2_2", "HW6_2_2\HW6_2_2.pyproj", "{56BCA985-65AF-4864-99A0-0DB48CE77659}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "HW6_2-3", "HW6_2-3\HW6_2-3.pyproj", "{601D01DF-007E-4F6C-A597-4DC0B2AE2E7E}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "HW6_2_4", "HW6_2_4\HW6_2_4.pyproj", "{5C77555B-A0A3-4993-9649-7398EB1A33A6}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "HW6_2_5", "HW6_2_5\HW6_2_5.pyproj", "{70B42886-916D-4600-983B-DB1D066B2CDC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{95730AD9-8C5C-4BF6-ADDF-60418E48C4A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95730AD9-8C5C-4BF6-ADDF-60418E48C4A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6D2B5C0-5FE1-4B5F-B935-D7F0A161B776}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6D2B5C0-5FE1-4B5F-B935-D7F0A161B776}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56BCA985-65AF-4864-99A0-0DB48CE77659}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56BCA985-65AF-4864-99A0-0DB48CE77659}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{601D01DF-007E-4F6C-A597-4DC0B2AE2E7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{601D01DF-007E-4F6C-A597-4DC0B2AE2E7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C77555B-A0A3-4993-9649-7398EB1A33A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C77555B-A0A3-4993-9649-7398EB1A33A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70B42886-916D-4600-983B-DB1D066B2CDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70B42886-916D-4600-983B-DB1D066B2CDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {81FBEA7B-2FBA-4514-B87B-9FABD7F2036C}
+	EndGlobalSection
+EndGlobal
